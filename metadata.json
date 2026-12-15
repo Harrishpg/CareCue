@@ -1,0 +1,6 @@
+{
+  "name": "CareCue",
+  "description": "Smart assistive patient monitoring dashboard for observable movement and assistance-request cues.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
